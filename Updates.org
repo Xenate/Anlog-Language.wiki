@@ -1,0 +1,8 @@
+** *Thursday Nov 5th, 2020.*
+Wow, this election is nuts. Do you want to develop and app?
+
+** *Wednesday Nov 4th, 2020.* 
+Fixed a bug in the custom token lexer and started building the string lexer. Also, created this github repository including the wiki. Also, updated the spec and added a few features to it.
+
+** *Monday Nov 3th, 2020.*
+Started the project and built the part of the lexer that identifies integers and started building the part of the lexer that identifies custom tokens.

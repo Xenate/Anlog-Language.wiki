@@ -1,3 +1,6 @@
+** *Friday Nov 6th, 2020.*
+Xenate: Starts re-writing the lexer using parboiled2 version 2.2.1
+
 ** *Thursday Nov 5th, 2020.*
 Wow, this election is nuts. Do you want to develop and app?
 

@@ -1,3 +1,6 @@
+** *Saturday Nov 7th, 2020.*
+Xenate: Stops re-writing the lexer using parboiled2 version 2.2.1 because it is awful and designed in an awful way. Going back to the original parser plan because it is better in every way and uses fewer dependencies.
+
 ** *Friday Nov 6th, 2020.*
 Xenate: Starts re-writing the lexer using parboiled2 version 2.2.1
 

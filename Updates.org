@@ -1,3 +1,6 @@
+** *Monday Nov 9th, 2020.*
+Don't swallow. Its cannibalism. 
+
 ** *Sunday Nov 8th, 2020.*
 Xenate: Switching back to Parboiled2 2.2.1 because it is faster than a handwritten parser.
 
